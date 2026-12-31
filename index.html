@@ -1,0 +1,9 @@
+---
+layout: base
+---
+<header><h1>Portfolio of Work</h1><p>Statistical Mechanics, solved questions</p><div class="mark">CU</div><p class="name">Chinomnso Umejiaku</p><p>solved the following questions.</p></header>
+<div class="grid">
+{% assign list = site.questions | sort: "day" | reverse %}
+{% for q in list %}<a class="card" href="{{ q.url | relative_url }}"><div class="thumb">$${{ q.teaser }}$$</div><span class="tick">✓</span><div class="info"><b>{{ q.title }}</b><small>{{ q.day | date: "%b %-d, %Y" }}</small><span>→</span></div></a>
+{% endfor %}</div>
+<footer>{{ site.questions.size }} solved so far.</footer>

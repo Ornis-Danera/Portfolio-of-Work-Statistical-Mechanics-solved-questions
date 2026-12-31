@@ -1,0 +1,5 @@
+title: Portfolio of Work
+collections:
+  questions:
+    output: true
+    permalink: /q/:name/

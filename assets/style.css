@@ -1,0 +1,22 @@
+:root{--back:#f3f4f6;--sheet:#fff;--soft:#f9fafb;--ink:#111827;--mute:#6b7280;--line:#e5e7eb;--blue:#2f6fed;--green:#16a34a;--note:#fef3c7;--noteink:#92400e;color-scheme:light}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:var(--back);color:var(--ink);font:1rem/1.65 'Noto Sans','Segoe UI',sans-serif;padding:2rem .75rem}
+.sheet{max-width:40rem;margin:auto;background:var(--sheet);padding:2.5rem clamp(1rem,5vw,3rem)}
+header{text-align:center}h1{font-size:1.7rem;margin:0}header p{margin:.2rem;color:var(--mute)}
+.mark{width:4.5rem;height:4.5rem;margin:1.2rem auto;border:3px double currentColor;border-radius:50%;display:grid;place-items:center;color:#9f2330;font:700 1.4rem Georgia,serif}
+header .name{color:var(--blue);font-weight:800;font-size:1.5rem;text-transform:uppercase}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(15rem,1fr));gap:1.25rem;margin-top:1.75rem}
+.card{border:1px solid var(--line);border-radius:12px;overflow:hidden;color:var(--ink);text-decoration:none;position:relative}
+.card:hover,.card:focus-visible{border-color:var(--blue)}
+.thumb{height:9rem;background:var(--soft);display:grid;place-items:center;overflow:hidden;border-bottom:1px solid var(--line);padding:.5rem}
+.tick{position:absolute;top:.5rem;right:.5rem;width:1.4rem;height:1.4rem;border-radius:50%;background:var(--green);color:#fff;display:grid;place-items:center;font-size:.8rem}
+.info{padding:.7rem .9rem;display:grid;grid-template-columns:1fr auto;align-items:end}
+.info b{grid-column:1/-1}.info small{color:var(--mute);text-transform:uppercase}
+.top{display:flex;gap:.75rem;align-items:center;margin-bottom:1.5rem;flex-wrap:wrap}
+.back{background:var(--ink);color:var(--sheet);width:2rem;height:2rem;border-radius:8px;display:grid;place-items:center;text-decoration:none}
+.top span{color:var(--mute);font-size:.9rem}
+h2{font-size:.8rem;text-transform:uppercase;letter-spacing:.08em;color:var(--mute);margin:2rem 0 .6rem}
+.body p,.body ol{margin:.6rem 0}mjx-container{overflow-x:auto;overflow-y:hidden;max-width:100%}
+#answer+*{border:1px solid var(--line);border-radius:12px;padding:1rem;font-size:1.5rem;font-weight:700}
+#notes+*{background:var(--note);color:var(--noteink);border-radius:8px;padding:.9rem 1rem}
+footer{border-top:1px solid var(--line);margin-top:2rem;padding-top:1rem;text-align:center;color:var(--mute);font-size:.85rem}

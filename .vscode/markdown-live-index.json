@@ -1,0 +1,95 @@
+{
+  "version": 5,
+  "links": [],
+  "fileMap": [
+    [
+      "readme",
+      "README.md"
+    ],
+    [
+      "2027-01-01",
+      "_questions/2027-01-01.md"
+    ],
+    [
+      "2026-12-31",
+      "_questions/2026-12-31.md"
+    ]
+  ],
+  "fileDisplayMap": [
+    [
+      "README.md",
+      "Portfolio of Work"
+    ],
+    [
+      "_questions/2027-01-01.md",
+      "Quantum dice, parts a and b"
+    ],
+    [
+      "_questions/2026-12-31.md",
+      "Entropy of four spins"
+    ]
+  ],
+  "fileMetadataMap": [
+    [
+      "README.md",
+      {
+        "path": "/",
+        "tags": [],
+        "preview": "Setup: upload everything to a GitHub repository, then Settings Pages Deploy from a branch main, / (r..."
+      }
+    ],
+    [
+      "_questions/2027-01-01.md",
+      {
+        "path": "/_questions",
+        "tags": [],
+        "preview": "Exercise 1.1 (layer 1). You roll two three-sided dice, each showing 1, 2 or 3. \"Rolling a 5\" means t..."
+      }
+    ],
+    [
+      "_questions/2026-12-31.md",
+      {
+        "path": "/_questions",
+        "tags": [],
+        "preview": "Four distinguishable spins can each point up or down. Find the number of microstates with two spins ..."
+      }
+    ]
+  ],
+  "tagMap": [],
+  "propertyMap": [
+    [
+      "layout",
+      [
+        "_questions/2027-01-01.md",
+        "_questions/2026-12-31.md"
+      ]
+    ],
+    [
+      "title",
+      [
+        "_questions/2027-01-01.md",
+        "_questions/2026-12-31.md"
+      ]
+    ],
+    [
+      "topic",
+      [
+        "_questions/2027-01-01.md"
+      ]
+    ],
+    [
+      "day",
+      [
+        "_questions/2027-01-01.md",
+        "_questions/2026-12-31.md"
+      ]
+    ],
+    [
+      "teaser",
+      [
+        "_questions/2027-01-01.md",
+        "_questions/2026-12-31.md"
+      ]
+    ]
+  ]
+}

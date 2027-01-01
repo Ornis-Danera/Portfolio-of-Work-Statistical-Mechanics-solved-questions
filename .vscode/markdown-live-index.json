@@ -3,10 +3,6 @@
   "links": [],
   "fileMap": [
     [
-      "readme",
-      "README.md"
-    ],
-    [
       "2027-01-01b",
       "_questions/2027-01-01b.md"
     ],
@@ -17,13 +13,13 @@
     [
       "2026-12-31",
       "_questions/2026-12-31.md"
+    ],
+    [
+      "readme",
+      "README.md"
     ]
   ],
   "fileDisplayMap": [
-    [
-      "README.md",
-      "Portfolio of Work"
-    ],
     [
       "_questions/2027-01-01b.md",
       "Quantum coins, part c"
@@ -35,23 +31,27 @@
     [
       "_questions/2026-12-31.md",
       "Entropy of four spins"
+    ],
+    [
+      "README.md",
+      "Portfolio of Work"
     ]
   ],
   "fileMetadataMap": [
-    [
-      "README.md",
-      {
-        "path": "/",
-        "tags": [],
-        "preview": "Setup: upload everything to a GitHub repository, then Settings Pages Deploy from a branch main, / (r..."
-      }
-    ],
     [
       "_questions/2027-01-01b.md",
       {
         "path": "/_questions",
         "tags": [],
         "preview": "Part (c) (layer 1). Each \"die\" now has only two sides, T and H, with T counted as smaller than H. We..."
+      }
+    ],
+    [
+      "_questions/2026-12-31.md",
+      {
+        "path": "/_questions",
+        "tags": [],
+        "preview": "Four distinguishable spins can each point up or down. Find the number of microstates with two spins ..."
       }
     ],
     [
@@ -63,11 +63,11 @@
       }
     ],
     [
-      "_questions/2026-12-31.md",
+      "README.md",
       {
-        "path": "/_questions",
+        "path": "/",
         "tags": [],
-        "preview": "Four distinguishable spins can each point up or down. Find the number of microstates with two spins ..."
+        "preview": "Setup: upload everything to a GitHub repository, then Settings Pages Deploy from a branch main, / (r..."
       }
     ]
   ],
@@ -77,16 +77,16 @@
       "layout",
       [
         "_questions/2027-01-01b.md",
-        "_questions/2027-01-01.md",
-        "_questions/2026-12-31.md"
+        "_questions/2026-12-31.md",
+        "_questions/2027-01-01.md"
       ]
     ],
     [
       "title",
       [
         "_questions/2027-01-01b.md",
-        "_questions/2027-01-01.md",
-        "_questions/2026-12-31.md"
+        "_questions/2026-12-31.md",
+        "_questions/2027-01-01.md"
       ]
     ],
     [
@@ -100,16 +100,16 @@
       "day",
       [
         "_questions/2027-01-01b.md",
-        "_questions/2027-01-01.md",
-        "_questions/2026-12-31.md"
+        "_questions/2026-12-31.md",
+        "_questions/2027-01-01.md"
       ]
     ],
     [
       "teaser",
       [
         "_questions/2027-01-01b.md",
-        "_questions/2027-01-01.md",
-        "_questions/2026-12-31.md"
+        "_questions/2026-12-31.md",
+        "_questions/2027-01-01.md"
       ]
     ]
   ]

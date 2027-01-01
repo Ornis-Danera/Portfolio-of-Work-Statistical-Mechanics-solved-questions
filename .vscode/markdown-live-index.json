@@ -7,6 +7,10 @@
       "README.md"
     ],
     [
+      "2027-01-01b",
+      "_questions/2027-01-01b.md"
+    ],
+    [
       "2027-01-01",
       "_questions/2027-01-01.md"
     ],
@@ -19,6 +23,10 @@
     [
       "README.md",
       "Portfolio of Work"
+    ],
+    [
+      "_questions/2027-01-01b.md",
+      "Quantum coins, part c"
     ],
     [
       "_questions/2027-01-01.md",
@@ -36,6 +44,14 @@
         "path": "/",
         "tags": [],
         "preview": "Setup: upload everything to a GitHub repository, then Settings Pages Deploy from a branch main, / (r..."
+      }
+    ],
+    [
+      "_questions/2027-01-01b.md",
+      {
+        "path": "/_questions",
+        "tags": [],
+        "preview": "Part (c) (layer 1). Each \"die\" now has only two sides, T and H, with T counted as smaller than H. We..."
       }
     ],
     [
@@ -60,6 +76,7 @@
     [
       "layout",
       [
+        "_questions/2027-01-01b.md",
         "_questions/2027-01-01.md",
         "_questions/2026-12-31.md"
       ]
@@ -67,6 +84,7 @@
     [
       "title",
       [
+        "_questions/2027-01-01b.md",
         "_questions/2027-01-01.md",
         "_questions/2026-12-31.md"
       ]
@@ -74,12 +92,14 @@
     [
       "topic",
       [
+        "_questions/2027-01-01b.md",
         "_questions/2027-01-01.md"
       ]
     ],
     [
       "day",
       [
+        "_questions/2027-01-01b.md",
         "_questions/2027-01-01.md",
         "_questions/2026-12-31.md"
       ]
@@ -87,6 +107,7 @@
     [
       "teaser",
       [
+        "_questions/2027-01-01b.md",
         "_questions/2027-01-01.md",
         "_questions/2026-12-31.md"
       ]
